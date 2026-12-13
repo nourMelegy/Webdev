@@ -119,7 +119,7 @@ app.get("/posts/:id/comments", async (req, res) => {
 });
 
 // Connect to MongoDB and start server
-mongoose.connect("mongodb+srv://nourmostafaasu_db_user:Jz2X6xKDbi9qx@clusterlab9.niegubn.mongodb.net/")
+mongoose.connect("mongodb+srv://nourmostafaasu_db_user:...@clusterlab9.niegubn.mongodb.net/")
     .then(() => {
         console.log("MongoDB connected successfully");
 
